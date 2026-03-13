@@ -1,0 +1,153 @@
+﻿@{
+    ViewData["Title"] = "Hotels";
+}
+
+<link rel="stylesheet" href="~/css/hot.css" />
+
+<style>
+    .hotel-info a,
+    .hotel-info a:link,
+    .hotel-info a:visited,
+    .hotel-info a:hover,
+    .hotel-info a:active {
+        text-decoration: none !important;
+        color: #1a237e !important;
+    }
+</style>
+
+<header>
+    <h1>Luxury Hotels Worldwide</h1>
+    <p>Experience exceptional stays at the world's finest locations</p>
+</header>
+
+<div class="container">
+    <div class="hotels-grid">
+        <!-- Santorini Hotel -->
+        <div class="hotel-card">
+            <div class="hotel-info">
+                <h2><a asp-controller="Hotels" asp-action="HotelGrece">Grace Santorini</a></h2>
+                <div class="hotel-location">Santorini, Greece</div>
+                <div class="rating">★★★★★</div>
+                <p class="hotel-description">Luxurious cliff-top hotel with infinity pools and stunning Aegean views.</p>
+                <div class="hotel-features">
+                    <span class="feature">Infinity Pool</span>
+                    <span class="feature">Spa</span>
+                    <span class="feature">Fine Dining</span>
+                </div>
+                <div class="hotel-price">From €800/night</div>
+            </div>
+        </div>
+
+        <!-- Machu Picchu Hotel -->
+        <div class="hotel-card">
+            <div class="hotel-info">
+                <h2><a asp-controller="Hotels" asp-action="PicchuHotel">Belmond Santuary Lodge</a></h2>
+                <div class="hotel-location">Machu Picchu, Peru</div>
+                <div class="rating">★★★★★</div>
+                <p class="hotel-description">The only hotel located at the entrance to Machu Picchu.</p>
+                <div class="hotel-features">
+                    <span class="feature">Mountain View</span>
+                    <span class="feature">Gourmet Restaurant</span>
+                    <span class="feature">Spa</span>
+                </div>
+                <div class="hotel-price">From $1,000/night</div>
+            </div>
+        </div>
+
+        <!-- Bali Hotel -->
+        <div class="hotel-card">
+            <div class="hotel-info">
+                <h2><a asp-controller="Hotels" asp-action="BaliHotel">Four Seasons Resort Bali</a></h2>
+                <div class="hotel-location">Bali, Indonesia</div>
+                <div class="rating">★★★★★</div>
+                <p class="hotel-description">Luxury villas with private pools overlooking the jungle.</p>
+                <div class="hotel-features">
+                    <span class="feature">Private Pool</span>
+                    <span class="feature">Yoga Classes</span>
+                    <span class="feature">Beach Access</span>
+                </div>
+                <div class="hotel-price">From $750/night</div>
+            </div>
+        </div>
+
+        <!-- Venice Hotel -->
+        <div class="hotel-card">
+            <div class="hotel-info">
+                <h2><a asp-controller="Hotels" asp-action="VeniceHotel">Aman Venice</a></h2>
+                <div class="hotel-location">Venice, Italy</div>
+                <div class="rating">★★★★★</div>
+                <p class="hotel-description">Opulent palazzo hotel on the Grand Canal.</p>
+                <div class="hotel-features">
+                    <span class="feature">Canal Views</span>
+                    <span class="feature">Art Gallery</span>
+                    <span class="feature">Fine Dining</span>
+                </div>
+                <div class="hotel-price">From €1,200/night</div>
+            </div>
+        </div>
+
+        <!-- Great Barrier Reef Hotel -->
+        <div class="hotel-card">
+            <div class="hotel-info">
+                <h2><a asp-controller="Hotels" asp-action="ReefHotel">Qualia Resort</a></h2>
+                <div class="hotel-location">Hamilton Island, Great Barrier Reef</div>
+                <div class="rating">★★★★★</div>
+                <p class="hotel-description">Luxury resort with direct access to the Great Barrier Reef.</p>
+                <div class="hotel-features">
+                    <span class="feature">Reef Access</span>
+                    <span class="feature">Private Beach</span>
+                    <span class="feature">Infinity Pool</span>
+                </div>
+                <div class="hotel-price">From AUD 1,300/night</div>
+            </div>
+        </div>
+
+        <!-- Kyoto Hotel -->
+        <div class="hotel-card">
+            <div class="hotel-info">
+                <h2><a asp-controller="Hotels" asp-action="KyotoHotel">Ritz-Carlton Kyoto</a></h2>
+                <div class="hotel-location">Kyoto, Japan</div>
+                <div class="rating">★★★★★</div>
+                <p class="hotel-description">Riverside luxury hotel blending modern comfort with Japanese tradition.</p>
+                <div class="hotel-features">
+                    <span class="feature">Japanese Garden</span>
+                    <span class="feature">Tea Ceremony</span>
+                    <span class="feature">Spa</span>
+                </div>
+                <div class="hotel-price">From ¥120,000/night</div>
+            </div>
+        </div>
+
+        <!-- Maldives Hotel -->
+        <div class="hotel-card">
+            <div class="hotel-info">
+                <h2><a asp-controller="Hotels" asp-action="MaldivesHotel">Soneva Jani</a></h2>
+                <div class="hotel-location">Maldives</div>
+                <div class="rating">★★★★★</div>
+                <p class="hotel-description">Overwater villas with retractable roofs and water slides.</p>
+                <div class="hotel-features">
+                    <span class="feature">Private Pool</span>
+                    <span class="feature">Water Slide</span>
+                    <span class="feature">Observatory</span>
+                </div>
+                <div class="hotel-price">From $3,000/night</div>
+            </div>
+        </div>
+
+        <!-- Dubai Hotel -->
+        <div class="hotel-card">
+            <div class="hotel-info">
+                <h2><a asp-controller="Hotels" asp-action="DubaiHotel">Burj Al Arab</a></h2>
+                <div class="hotel-location">Dubai, UAE</div>
+                <div class="rating">★★★★★</div>
+                <p class="hotel-description">Iconic sail-shaped hotel offering ultimate luxury.</p>
+                <div class="hotel-features">
+                    <span class="feature">Butler Service</span>
+                    <span class="feature">Helipad</span>
+                    <span class="feature">Gold Interiors</span>
+                </div>
+                <div class="hotel-price">From $1,500/night</div>
+            </div>
+        </div>
+    </div>
+</div>

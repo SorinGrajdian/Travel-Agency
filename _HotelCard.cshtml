@@ -1,0 +1,19 @@
+﻿@model dynamic
+<div class="blog-item">
+    <div class="blog-item-img">
+        <img src="~/assets/@Model.Image" alt="art">
+    </div>
+    <div class="blog-item-info">
+        <h3>@Model.Name</h3>
+        <p>Price for hotel: @Model.Price€</p>
+    </div>
+    <a asp-controller="Hotels" asp-action="HotelGrece" style="text-decoration:none;">
+        <div class="hotel-card">
+            <h2>Grace Santorini</h2>
+            <p>Santorini, Greece</p>
+            <p>⭐⭐⭐⭐⭐</p>
+            <p>From €800/night</p>
+        </div>
+    </a>
+
+</div>
